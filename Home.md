@@ -10,10 +10,13 @@
 > ## Phased record:  
 ### September 8th
 User interviews to get feedback  
+[Interview questions](https://docs.google.com/document/d/1tKs01laMH2L1gqj08oT8GuxXulsDDqFa1yo5MD3mmRE/edit)  
 [interview script](https://github.com/DECO3500-start-swinging/project/tree/main/interview%20script)  
 
 ### September 11th  
-Organize meetings, sort out user feedback and raise questions by Zoom
+Organize meetings, sort out user feedback and raise questions by Zoom  
+The iteration process is recorded on the miro
 
 ### September 12th 
-Determine the conceptual model
+Determine the conceptual model  
+Prototype of project layout at design appearance stage
