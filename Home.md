@@ -18,5 +18,10 @@ Organize meetings, sort out user feedback and raise questions by Zoom
 The iteration process is recorded on the miro
 
 ### September 12th 
-Determine the conceptual model  
+Determine the conceptual model & Identify target users  
 Prototype of project layout at design appearance stage
+
+
+
+Reference:
+Julia M Cameron.,Pexels, 2020. https://www.pexels.com/zh-cn/photo/4145153/
