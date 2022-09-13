@@ -15,12 +15,14 @@ User interviews to get feedback
 
 ### September 11th  
 Organize meetings, sort out user feedback and raise questions by Zoom  
-The iteration process is recorded on the miro
+The iteration process is recorded on the miro  
 
 ### September 12th 
-Determine the conceptual model & Identify target users  
-Prototype of project layout at design appearance stage
-
+Background/Academic research (Mingyi Ren)
+Refine design requirements(Lifei Liu & Benzhuo Tian)
+Determine the conceptual model(Jiayu Chen)
+Identify target users(Futian Jiang)  
+Prototype of project layout at design appearance stage(Xin Gong)
 
 ***
 
