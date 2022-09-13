@@ -8,4 +8,12 @@
 
 
 > ## Phased record:  
-September 8th
+### September 8th
+User interviews to get feedback  
+[interview script](https://github.com/DECO3500-start-swinging/project/tree/main/interview%20script)  
+
+### September 11th  
+Organize meetings, sort out user feedback and raise questions by Zoom
+
+### September 12th 
+Determine the conceptual model
