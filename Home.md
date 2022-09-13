@@ -18,11 +18,11 @@ Organize meetings, sort out user feedback and raise questions by Zoom
 The iteration process is recorded on the miro  
 
 ### September 12th 
-Background/Academic research (Mingyi Ren)
-Refine design requirements(Lifei Liu & Benzhuo Tian)
-Determine the conceptual model(Jiayu Chen)
+Background/Academic research (Mingyi Ren)  
+Refine design requirements(Lifei Liu & Benzhuo Tian)  
+Determine the conceptual model(Jiayu Chen)  
 Identify target users(Futian Jiang)  
-Prototype of project layout at design appearance stage(Xin Gong)
+Prototype of project layout at design appearance stage(Xin Gong)  
 
 ***
 
