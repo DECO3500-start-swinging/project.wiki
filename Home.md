@@ -24,6 +24,15 @@ Determine the conceptual model(Jiayu Chen)
 Identify target users(Futian Jiang)  
 Prototype of project layout at design appearance stage(Xin Gong)  
 
+### September 30th 
+Simple division of labor (prototype design, user testing)  
+
+### October 3th 
+Complete the simple design of the prototype and conduct user testing  
+
+### October 5th 
+Stand-up
+
 ***
 
 
