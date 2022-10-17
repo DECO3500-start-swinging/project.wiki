@@ -1,7 +1,7 @@
 # **Welcome to the DECO3500 Start Swinging project wiki!** 
 
 ***
-[Overview](https://github.com/DECO3500-start-swinging/project/wiki/Overview) framework
+[Overview](https://github.com/DECO3500-start-swinging/project/wiki/Overview) [Prototype] [Summary]
 **Leader:** Xin Gong  
 **Team member:** Benzhuo Tian, Mingyi Ren, Futian Jiang, Jiayu Chen, Yifei Liu
 ![](https://images.pexels.com/photos/4145153/pexels-photo-4145153.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1)  
@@ -32,9 +32,10 @@ Simple division of labor (prototype design, user testing)
 Complete the simple design of the prototype and conduct user testing  
 
 ### October 5th 
-Stand-up
+Stand-up  
 
-***
+### October 12th  
+Stand-up  
 
 
 ## Reference:  
