@@ -7,4 +7,6 @@
 **Leader:** Xin Gong  
 **Team member:** Benzhuo Tian, Mingyi Ren, Futian Jiang, Jiayu Chen, Yifei Liu  
 ***
-![Poster](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/Poster.png?raw=true)
+![Poster](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/Poster.png?raw=true)  
+![brochure_a](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/brochure%20-%20front%20page%20.png?raw=true)  
+![brochure_b](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/brochure%20-%20back%20page%20.jpg?raw=true)  
