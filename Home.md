@@ -8,6 +8,3 @@
 **Team member:** Benzhuo Tian, Mingyi Ren, Futian Jiang, Jiayu Chen, Yifei Liu  
 ***
 ![Poster](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/Poster.png?raw=true)
-
-## Reference:  
-Julia M Cameron.,Pexels, 2020. https://www.pexels.com/zh-cn/photo/4145153/****
