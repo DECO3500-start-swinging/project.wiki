@@ -11,9 +11,9 @@ In fact online education can improve the quality of students' learning by mimick
 ---
 
 ## Reference  
-Crick, T., Knight, C., Watermeyer, R., & Goodall, J. (2021). An Overview of the Impact of COVID-19 and "Emergency Remote Teaching" on International CS Education Practitioners.  <br />
-Klomsri, T., Grebäck, L., & Tedre, M. (2013). Social media in everyday learning: how Facebook supports informal learning among young adults in South Africa Proceedings of the 13th Koli Calling International Conference on Computing Education Research, Koli, Finland. https://doi-org.ezproxy.library.uq.edu.au/10.1145/2526968.2526983  <br />
-Laru, J., Näykki, P., & Järvelä, S. (2009). Does social software fit for all? examining students' profiles and activities in collaborative learning mediated by social software Proceedings of the 9th international conference on Computer supported collaborative learning - Volume 1, Rhodes, Greece.  <br />
-Latulipe, C., & Jaeger, A. D. (2022). Comparing Student Experiences of Collaborative Learning in Synchronous CS1 Classes in Gather.Town vs. Zoom Proceedings of the 53rd ACM Technical Symposium on Computer Science Education V. 1, Providence, RI, USA. https://doi-org.ezproxy.library.uq.edu.au/10.1145/3478431.3499383  <br />
+Crick, T., Knight, C., Watermeyer, R., & Goodall, J. (2021). An Overview of the Impact of COVID-19 and "Emergency Remote Teaching" on International CS Education Practitioners.  <br /><br />
+Klomsri, T., Grebäck, L., & Tedre, M. (2013). Social media in everyday learning: how Facebook supports informal learning among young adults in South Africa Proceedings of the 13th Koli Calling International Conference on Computing Education Research, Koli, Finland. https://doi-org.ezproxy.library.uq.edu.au/10.1145/2526968.2526983  <br /><br />
+Laru, J., Näykki, P., & Järvelä, S. (2009). Does social software fit for all? examining students' profiles and activities in collaborative learning mediated by social software Proceedings of the 9th international conference on Computer supported collaborative learning - Volume 1, Rhodes, Greece.  <br /><br />
+Latulipe, C., & Jaeger, A. D. (2022). Comparing Student Experiences of Collaborative Learning in Synchronous CS1 Classes in Gather.Town vs. Zoom Proceedings of the 53rd ACM Technical Symposium on Computer Science Education V. 1, Providence, RI, USA. https://doi-org.ezproxy.library.uq.edu.au/10.1145/3478431.3499383  <br /><br />
 Mogavi, R. H., Zhao, Y., Haq, E. U., Hui, P., & Ma, X. (2021). Student Barriers to Active Learning in Synchronous Online Classes: Characterization, Reflections, and Suggestions Proceedings of the Eighth ACM Conference on Learning @ Scale,
-Virtual Event, Germany. https://doi-org.ezproxy.library.uq.edu.au/10.1145/3430895.3460126  <br />
+Virtual Event, Germany. https://doi-org.ezproxy.library.uq.edu.au/10.1145/3430895.3460126  <br /><br />
