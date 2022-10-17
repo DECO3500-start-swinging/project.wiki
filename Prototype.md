@@ -5,7 +5,7 @@ _**Welcome to the DECO3500 Start Swinging project wiki!**_
 ***
 ## [Prototype Folder Link](https://github.com/DECO3500-start-swinging/project/tree/main/Prototype)  
 
-## Explanation  
+## Usage  
 Click the hyperlink of the Lofi-Hifi prototype name below to experience by web Adobe XD.  
 The Function Prototype need to be downloaded by the link and configured.  
 **Please follow Readme Functional_ Prototype.docx guidance file for environment configuration**
