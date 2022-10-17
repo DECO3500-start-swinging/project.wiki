@@ -1,4 +1,8 @@
-# **Welcome to the DECO3500 Start Swinging project wiki!**  
+# **Welcome to the DECO3500 Start Swinging project wiki!** 
+
+***
+
+[Overview](https://github.com/DECO3500-start-swinging/project/wiki/Overview) framework
 ## [Github](https://github.com/DECO3500-start-swinging/project.git  )  
 ## [Miro Link](https://miro.com/app/board/uXjVPYABAAc=/  )  
 **Leader:** Xin Gong  
