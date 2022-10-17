@@ -6,7 +6,7 @@ _**Welcome to the DECO3500 Start Swinging project wiki!**_
 ## [Prototype Folder Link](https://github.com/DECO3500-start-swinging/project/tree/main/Prototype)  
 
 ## Usage  
-Click the hyperlink of the Lofi-Hifi prototype name below to experience by web Adobe XD[1].  
+Click the hyperlink of the Lofi-Hifi prototype name below to experience by web Adobe XD(Adobe.).  
 The Function Prototype need to be downloaded by the link and configured.  
 **Please follow Readme Functional_ Prototype.docx guidance file for environment configuration**
 
@@ -45,4 +45,4 @@ After the first stand up, our team complete the design of Mid-fi prototype with 
 ---
 
 ## Reference  
-[1] Adobe XD. (2022). Adobe, Adobe. [Online]. Available: https://www.adobe.com/cn/products/xd.html
+Adobe XD. (2022). Adobe, Adobe. [Online]. Available: https://www.adobe.com/cn/products/xd.html
