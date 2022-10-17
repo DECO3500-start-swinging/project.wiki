@@ -1,7 +1,7 @@
 # **Welcome to the DECO3500 Start Swinging project wiki!** 
 
 ***
-**[Overview](https://github.com/DECO3500-start-swinging/project/wiki/Overview)**&emsp; &emsp; &emsp; **[Prototype](https://github.com/DECO3500-start-swinging/project/wiki/Prototype)**&emsp; &emsp; &emsp; **[Summary](https://github.com/DECO3500-start-swinging/project/wiki/Summary)**  
+## **[Overview](https://github.com/DECO3500-start-swinging/project/wiki/Overview)**&emsp; &emsp; &emsp; **[Prototype](https://github.com/DECO3500-start-swinging/project/wiki/Prototype)**&emsp; &emsp; &emsp; **[Summary](https://github.com/DECO3500-start-swinging/project/wiki/Summary)**  
 ***
 
 **Leader:** Xin Gong  
