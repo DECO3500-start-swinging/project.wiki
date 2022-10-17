@@ -42,3 +42,7 @@ After the first stand up, our team complete the design of Mid-fi prototype with 
 ![Function prototype 1](https://github.com/DECO3500-start-swinging/project/blob/main/Prototype/Prototype%20Preview/function%20prototype%201.png?raw=true)   
 ![Function prototype 2](https://github.com/DECO3500-start-swinging/project/blob/main/Prototype/Prototype%20Preview/function%20prototype%202.png?raw=true) 
 
+---
+
+## Reference  
+Adobe XD. (2022). Adobe, Adobe. [Online]. Available: https://www.adobe.com/cn/products/xd.html
