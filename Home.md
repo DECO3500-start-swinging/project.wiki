@@ -3,7 +3,7 @@
 ***
 [Overview](https://github.com/DECO3500-start-swinging/project/wiki/Overview) [Prototype] [Summary]
 **Leader:** Xin Gong  
-**Team member:** Benzhuo Tian, Mingyi Ren, Futian Jiang, Jiayu Chen, Yifei Liu
+**Team member:** Benzhuo Tian, Mingyi Ren, Futian Jiang, Jiayu Chen, Yifei Liu  
 !(Poster)[Exhibition materials/Poster.png]
 
 
