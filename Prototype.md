@@ -5,6 +5,9 @@ _**Welcome to the DECO3500 Start Swinging project wiki!**_
 ***
 ## [Prototype Folder Link](https://github.com/DECO3500-start-swinging/project/tree/main/Prototype)  
 
+## Mention  
+Click the hyperlink of the prototype name below to experience  
+
 ## [Lo-fi prototype](https://www.figma.com/proto/FJSUCfxYCJw0RYdwDaM0T7/Untitled?node-id=3%3A62&scaling=scale-down&page-id=0%3A1)  
 Our team completed the project conception after the first user interview at September 12th. Preliminarily determined the layout of the prototype  
 ![Lo-fi prototype](https://github.com/DECO3500-start-swinging/project/blob/main/Prototype/Prototype%20Preview/low%20fidelity%20prototype%20overview.jpg?raw=true)  
