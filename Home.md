@@ -1,9 +1,10 @@
 # **Welcome to the DECO3500 Start Swinging project wiki!** 
 
 ***
-## **[Home](https://github.com/DECO3500-start-swinging/project/wiki/Home)**&emsp; &emsp; &emsp; **[Prototype](https://github.com/DECO3500-start-swinging/project/wiki/Prototype)**&emsp; &emsp; &emsp; **[Summary](https://github.com/DECO3500-start-swinging/project/wiki/Summary)**&emsp; &emsp; &emsp; **[Process](https://github.com/DECO3500-start-swinging/project/wiki/Process)**
+## **[Home](https://github.com/DECO3500-start-swinging/project/wiki/Home)**&emsp; &emsp; &emsp; **[Prototype](https://github.com/DECO3500-start-swinging/project/wiki/Prototype)**&emsp; &emsp; &emsp; **[Summary](https://github.com/DECO3500-start-swinging/project/wiki/Summary)**&emsp; &emsp; &emsp; **[Process](https://github.com/DECO3500-start-swinging/project/wiki/Process)**  
 ***
 
+**Team:** Start-Swinging
 **Leader:** Xin Gong  
 **Team member:** Benzhuo Tian, Mingyi Ren, Futian Jiang, Jiayu Chen, Yifei Liu  
 ***
