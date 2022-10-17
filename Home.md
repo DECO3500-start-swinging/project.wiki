@@ -10,8 +10,9 @@
 ***
 ![Poster](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/Poster.png?raw=true)  
 ![brochure_a](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/brochure%20-%20front%20page%20.png?raw=true)  
-![brochure_b](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/brochure%20-%20back%20page%20.jpg?raw=true)  
-> ## Phased record  
+![brochure_b](https://github.com/DECO3500-start-swinging/project/blob/main/Exhibition%20materials/brochure%20-%20back%20page%20.jpg?raw=true) 
+ 
+> ## Simple Phased record  
 September 8th
 User interviews to get feedback  
 [Interview questions](https://docs.google.com/document/d/1tKs01laMH2L1gqj08oT8GuxXulsDDqFa1yo5MD3mmRE/edit)  
