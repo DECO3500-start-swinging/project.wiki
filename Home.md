@@ -36,6 +36,3 @@ Complete the simple design of the prototype and conduct user testing
 
 ### October 5th 
 Stand-up  
-
-### October 12th  
-Stand-up
