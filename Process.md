@@ -36,3 +36,9 @@ For the presentation of the next Stand up meeting, our team made a story board t
 After completing the standup, our team continue to do the second user testing, the team decided to add icons and information prompts to the function of sharing files in the  prototype, to add voice and portable conference functions other than text to the  pages of user communication, to improve the original task progress sharing  function, and to add User's personalization settings, etc.
 ![hi-fi](https://github.com/DECO3500-start-swinging/project/blob/main/Prototype/Prototype%20Preview/high%20fidelity%20prototype%20third%20edition%20overview.jpg?raw=true)
 
+---
+
+Reference
+StoryboardThat. (n.d.). Storyboard-Creator. StoryboardThat. Retrieved September 19 from https://www.storyboardthat.com/ <br /><br />
+Miro. (2022). Miro. In Miro. https://miro.com/app
+
