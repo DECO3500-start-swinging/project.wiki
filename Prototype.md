@@ -46,3 +46,4 @@ After the first stand up, our team complete the design of Mid-fi prototype with 
 
 ## Reference  
 Adobe XD. (2022). Adobe, Adobe. [Online]. Available: https://www.adobe.com/cn/products/xd.html
+https://github.com/ibimina/interactive-comments-section-main
